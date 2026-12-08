@@ -1,9 +1,9 @@
 package com.winrisk.game.serialization;
 
 public interface Saveable {
-    void fromSketch(Sketch sketch);
+  void fromSketch(Sketch sketch);
 
-    Class<? extends Sketch> getSketchClass();
+  Class<? extends Sketch> getSketchClass();
 
-    Sketch toSketch();
+  Sketch toSketch();
 }
