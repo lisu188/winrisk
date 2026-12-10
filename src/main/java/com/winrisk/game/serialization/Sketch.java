@@ -1,5 +1,3 @@
 package com.winrisk.game.serialization;
 
-public interface Sketch {
-
-}
+public interface Sketch {}
